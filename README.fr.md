@@ -329,6 +329,8 @@ Planche-Contact est donc particulièrement utile lorsque vous voulez simplement 
 
 La **version Windows** a maintenant son propre projet, [planche-contact-windows](https://github.com/gillesmagneville/planche-contact-windows) : ce dépôt ne contient plus l'empaquetage Windows (voir le [CHANGELOG](CHANGELOG.fr.md)).
 
+La version **5.3.1** est une version de maintenance de la version Linux : le menu « Thème » de la fenêtre s'ouvre sur **Système**, la fenêtre principale n'a plus besoin de défiler sur un écran courant, et l'installation ou la désinstallation du paquet `.deb` redémarre vraiment Nautilus, si bien que l'entrée **Ouvrir dans Planche-Contact** apparaît ou disparaît aussitôt.
+
 La version **5.3.0** ajoute une entrée **Ouvrir dans Planche-Contact** au menu du clic droit du gestionnaire de fichiers : sur un dossier, ou sur une sélection de photos, dans Nautilus (Linux, paquet `.deb`) et dans l'Explorateur de Windows (premier niveau du menu de Windows 11). Le programme s'ouvre avec ce dossier, ou avec ces seules photos, et les résultats sont générés dans le même dossier. La ligne de commande gagne `--files-from`, qui traite une liste de photos.
 
 La version **5.2.2** est une version de maintenance : le programme ne gagne aucune nouvelle fonctionnalité. L'installeur Windows parle maintenant les quatre langues du programme et propose ses raccourcis et une case « Lancer », les messages du journal et l'équivalent 24×36 des légendes suivent la langue du programme, les textes espagnols et allemands ont été relus, et la construction de l'AppImage est plus robuste.
